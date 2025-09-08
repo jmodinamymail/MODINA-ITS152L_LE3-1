@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "5hIcQ5DdkWE=",
+  "dgSpecHash": "A2UwkoqWv5w=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Noelj\\source\\repos\\ModinaLE2\\BlogDataLibrary\\BlogDataLibrary.csproj",
+  "projectFilePath": "C:\\Users\\Noelj\\source\\repos\\ModinaLE3\\BlogDataLibrary\\BlogDataLibrary.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Noelj\\.nuget\\packages\\dapper\\2.1.66\\dapper.2.1.66.nupkg.sha512",
     "C:\\Users\\Noelj\\.nuget\\packages\\microsoft.extensions.configuration\\9.0.8\\microsoft.extensions.configuration.9.0.8.nupkg.sha512",

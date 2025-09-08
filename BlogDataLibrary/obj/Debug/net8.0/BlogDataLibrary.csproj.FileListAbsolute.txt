@@ -10,3 +10,4 @@ C:\Users\Noelj\source\repos\ModinaLE2\BlogDataLibrary\obj\Debug\net8.0\BlogDataL
 C:\Users\Noelj\source\repos\ModinaLE2\BlogDataLibrary\obj\Debug\net8.0\refint\BlogDataLibrary.dll
 C:\Users\Noelj\source\repos\ModinaLE2\BlogDataLibrary\obj\Debug\net8.0\BlogDataLibrary.pdb
 C:\Users\Noelj\source\repos\ModinaLE2\BlogDataLibrary\obj\Debug\net8.0\ref\BlogDataLibrary.dll
+C:\Users\Noelj\source\repos\ModinaLE2\BlogDataLibrary\obj\Debug\net8.0\BlogDataLibrary.csproj.AssemblyReference.cache

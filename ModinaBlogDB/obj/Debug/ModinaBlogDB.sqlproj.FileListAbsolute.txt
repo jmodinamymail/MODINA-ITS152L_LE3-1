@@ -2,9 +2,9 @@ C:\Users\Noelj\source\repos\ModinaLE2\ModinaBlogDB\bin\Debug\ModinaBlogDB.dacpac
 C:\Users\Noelj\source\repos\ModinaLE2\ModinaBlogDB\bin\Debug\ModinaBlogDB.dll
 C:\Users\Noelj\source\repos\ModinaLE2\ModinaBlogDB\bin\Debug\ModinaBlogDB.pdb
 C:\Users\Noelj\source\repos\ModinaLE2\ModinaBlogDB\obj\Debug\ModinaBlogDB.sqlproj.AssemblyReference.cache
+C:\Users\Noelj\source\repos\ModinaLE2\ModinaBlogDB\obj\Debug\ModinaBlogDB.dll
+C:\Users\Noelj\source\repos\ModinaLE2\ModinaBlogDB\obj\Debug\ModinaBlogDB.pdb
 C:\Users\Noelj\source\repos\ModinaLE2\ModinaBlogDB\obj\Debug\Model.xml
 C:\Users\Noelj\source\repos\ModinaLE2\ModinaBlogDB\obj\Debug\refactor.xml
 C:\Users\Noelj\source\repos\ModinaLE2\ModinaBlogDB\obj\Debug\postdeploy.sql
 C:\Users\Noelj\source\repos\ModinaLE2\ModinaBlogDB\obj\Debug\predeploy.sql
-C:\Users\Noelj\source\repos\ModinaLE2\ModinaBlogDB\obj\Debug\ModinaBlogDB.dll
-C:\Users\Noelj\source\repos\ModinaLE2\ModinaBlogDB\obj\Debug\ModinaBlogDB.pdb
